@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 1,
+
+  "checkIntervalSeconds": 600,
+  "fastCheckIntervalSeconds": 180,
+  "configPollMinutes": 30,
+
+  "alertThresholdPercent": 12.0,
+  "alertCooldownMinutes": 60,
+
+  "thresholds": { "moderate": 4.0, "high": 12.0, "extreme": 25.0 },
+
+  "alert": {
+    "title": "ALERTA DE DEFESA CIVIL • RISCO DE TORNADO",
+    "message": "Condições favoráveis a tempestades severas em {city}. Probabilidade estimada de tornado: {prob}% (estimativa experimental). Rajadas de {gust} km/h. Afaste-se de janelas, abrigue-se em local fechado e resistente e acompanhe os canais oficiais da Defesa Civil (199).",
+    "messageExtreme": "RISCO EXTREMO em {city}: probabilidade estimada de tornado {prob}%, rajadas de {gust} km/h. Procure abrigo AGORA em cômodo interno, no andar mais baixo, longe de janelas. Em emergência, ligue 199 (Defesa Civil) ou 193 (Bombeiros).",
+    "footer": "Estimativa automática e experimental com dados Open-Meteo. Não substitui alertas oficiais da Defesa Civil, INMET ou SIMEPAR."
+  },
+
+  "audio": {
+    "loop": true,
+    "maxLoopSeconds": 120,
+    "volumePercent": 100,
+    "customUrl": ""
+  },
+
+  "features": {
+    "audioEnabled": true,
+    "vibrationEnabled": true,
+    "fullScreenIntent": true,
+    "testButtonEnabled": true,
+    "monitoringEnabled": true
+  },
+
+  "estimator": {
+    "baseProbabilityPercent": 0.1,
+    "weightScale": 1.0,
+    "maxProbabilityPercent": 50.0
+  }
+}
